@@ -1,0 +1,14 @@
+{
+  "keywords": {
+    "pengiriman": ["pengiriman", "kirim", "ekspedisi", "ongkos kirim", "ongkir", "kurir", "instan", "sameday", "gojek", "grab"],
+    "pembayaran": ["bayar", "pembayaran", "cod", "transfer", "shopeepay", "spaylater", "cicilan", "virtual account", "paylater"],
+    "lokasi": ["lokasi", "alamat", "toko", "daerah", "kota", "cabang", "dari mana"],
+    "peralatan_makanminum": ["gelas", "piring", "botol", "cangkir", "makan", "minum", "sendok", "garpu", "mangkok"]
+  },
+  "responses": {
+    "pengiriman": "Produk kaca/pecah belah IKEA kami kirimkan dari Surabaya dengan standar keamanan (bubble wrap). Tersedia kurir reguler (SPX, J&T, JNE, dll) maupun Instan/Same Day untuk meminimalisir risiko bagi pembeli di area Surabaya.",
+    "pembayaran": "Sistem pembayaran pesanan IKEA sepenuhnya aman melalui Shopee (ShopeePay, SPayLater, Transfer, Minimarket, atau COD).",
+    "lokasi": "Toko dan gudang penyimpanan produk IKEA kami berlokasi di Surabaya, Jawa Timur.",
+    "peralatan_makanminum": "Kami menyediakan alat makan & minum IKEA yang minimalis dan estetik. Ada Gelas Kaca Bening REKO (isi 6), Piring Kaca Temper OFTAST, Botol Air KORKEN, dan Cangkir Kopi VARDERA. Silakan cek selengkapnya di etalase toko."
+  }
+}
